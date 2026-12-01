@@ -1,5 +1,5 @@
 {% set name = "coloraide" %}
-{% set version = "8.17" %}
+{% set version = "8.17.1" %}
 
 package:
   name: "{{ name|lower }}"
@@ -7,7 +7,7 @@ package:
 
 source:
   url: "https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz"
-  sha256: 1adc95cd2d16e9055672059d2e1fe06affb2492f4105c4ab9188b1becfa8e67b
+  sha256: a939798f2a333a1b2dfa9704a319d3dfa01f50607c3f42d86ca68b0ca33630ef
 
 build:
   number: 0
